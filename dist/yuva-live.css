@@ -1,0 +1,40 @@
+.yp-live-workspace { margin-block: 1.25rem; }
+.yp-live-workspace:empty { display: none; }
+.yp-live-parent :is(.yp-trial-banner,.yp-trial-control,.yp-parent-summary-grid,.yp-parent-section-heading,.yp-flow-card,.yp-activity-card) { display: none; }
+.yp-live-child :is(.yp-child-hero .yp-child-stat,.yp-child-hero #ypChildPhotoInput,.yp-child-hero #ypChildAiStyle) { display: none; }
+.yp-live-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: .9rem; align-items: start; }
+.yp-live-panel { --live-border: #c8b8ec; background: #fbf8ff; color: #24164a; border: 1px solid var(--live-border); border-radius: 18px; padding: clamp(.8rem, 2vw, 1.3rem); margin-bottom: .9rem; min-width: 0; overflow-wrap: anywhere; }
+.yp-live-panel h3 { margin: 0 0 .65rem; font-size: 1.2rem; color: inherit; }
+.yp-live-panel h4 { margin: 0; color: inherit; }
+.yp-live-panel p { margin: .45rem 0; line-height: 1.45; color: inherit; }
+.yp-live-panel .yp-live-status { color: #634299; font-size: .9rem; }
+.yp-live-status:empty { display: none; }
+.yp-live-panel button { border: 1px solid #8c6bc3; padding: .5rem .8rem; margin: .2rem .25rem .2rem 0; background: #ede2ff; color: #2f1859; border-radius: 9px; font: inherit; font-size: .9rem; cursor: pointer; }
+.yp-live-panel button:disabled { opacity: .48; cursor: default; }
+.yp-live-panel :is(button,input,textarea,select):focus-visible { outline: 2px solid #ab75fc; outline-offset: 2px; }
+.yp-live-panel :is(input:not([type=checkbox]),select,textarea) { width: 100%; border: 1px solid #a88ed0; border-radius: 8px; background: #fff; color: #20103a; font: inherit; padding: .45rem; }
+.yp-live-panel textarea { min-height: 4rem; resize: vertical; }
+.yp-live-form { display: grid; gap: .55rem; margin-block: .65rem; }
+.yp-live-form button { justify-self: start; }
+.yp-live-field { display: block; font-size: .9rem; flex: 1 1 10rem; margin-block: .15rem; }
+.yp-live-field span { display: block; margin-bottom: .25rem; }
+.yp-live-row { display: flex; flex-wrap: wrap; gap: .25rem .5rem; align-items: end; }
+.yp-live-item { border-top: 1px solid var(--live-border); margin-top: .7rem; padding-top: .65rem; }
+.yp-live-list { padding-inline-start: 1.3rem; margin-block: .5rem; }
+.yp-live-panel pre { overflow: auto; max-width: 100%; }
+.yp-live-child .yp-live-panel { --live-border: #5e487b; background: #221939; color: #fbf5ff; }
+.yp-live-child .yp-live-panel .yp-live-status { color: #e4ccff; }
+.yp-chess-board { display: grid; grid-template-columns: repeat(8, 1fr); width: min(100%, 28rem); aspect-ratio: 1; border: 2px solid #765794; margin-block: .7rem; }
+.yp-live-panel .yp-chess-board button { border: 0; margin: 0; border-radius: 0; padding: 0; color: #241336; font-size: clamp(.8rem, 5vw, 2.4rem); display: grid; place-items: center; }
+.yp-chess-board .light { background: #f4e6f7; }
+.yp-chess-board .dark { background: #ba9ace; }
+.yp-chess-board .selected { box-shadow: inset 0 0 0 3px #7638ad; }
+.yp-chess-board .legal { box-shadow: inset 0 0 0 3px #238f78; }
+.yp-ludo-board { display: grid; grid-template: repeat(14, 1fr) / repeat(14, 1fr); width: min(100%, 28rem); aspect-ratio: 1; margin-block: .7rem; border: 1px solid #a88ed0; }
+.yp-ludo-board > span { display: grid; place-items: center; border: 1px solid #9d78cb; font-size: clamp(.45rem, 1.5vw, .75rem); line-height: 1; background: #30214a; }
+.yp-ludo-board .safe { background: #69368b; }
+.yp-ludo-board strong { grid-area: 2 / 2 / 14 / 14; place-self: center; font-size: clamp(.8rem, 3vw, 1.8rem); }
+.yp-live-panel .yp-inferno-card { min-height: 4rem; color: #171222; white-space: normal; }
+.yp-live-panel .yp-inferno-card[data-colour="blazing_red"] { background: #ffb0b0; }
+.yp-live-panel .yp-inferno-card[data-colour="lightning_cyan"] { background: #9df6ff; }
+.yp-live-panel .yp-inferno-card[data-colour="indigo"] { background: #d1c2ff; }
